@@ -6,7 +6,7 @@ test.describe('Таблиця даних', () => {
 	await page.goto('/tables');
     });
 
-    test('таблиця містить очікувану кількість рядків', async ({ page }) => {
+    test('таблиця містить очікувану кількість рядків', { tag: '@smoke' }, async ({ page }) => {
 	await expect(page.locator('#table1 tbody tr')).toHaveCount(4);
     });
 

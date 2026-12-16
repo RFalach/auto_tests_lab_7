@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test.describe('Елементи форм', () => {
 
-    test('вибір значення у випадному списку', async ({ page }) => {
+    test('вибір значення у випадному списку', { tag: '@smoke' }, async ({ page }) => {
 	await page.goto('/dropdown');
 	const dropdown = page.locator('#dropdown');
 

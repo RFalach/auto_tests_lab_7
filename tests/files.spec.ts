@@ -4,7 +4,7 @@ import fs from 'node:fs';
 
 test.describe('Файлові операції', () => {
 
-    test('вивантаження файлу на сервер', async ({ page }) => {
+    test('вивантаження файлу на сервер', { tag: '@smoke' }, async ({ page }) => {
 	await page.goto('/upload');
 
 	const filePath = path.join(__dirname, 'files', 'upload-sample.txt');
