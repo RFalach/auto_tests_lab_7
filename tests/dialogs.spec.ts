@@ -6,7 +6,7 @@ test.describe('Діалоги JavaScript', () => {
 	await page.goto('/javascript_alerts');
     });
 
-    test('просте повідомлення', async ({ page }) => {
+    test('просте повідомлення', { tag: '@smoke' }, async ({ page }) => {
 	page.once('dialog', async (dialog) => {
 	    expect(dialog.type()).toBe('alert');
 	    expect(dialog.message()).toBe('I am a JS Alert');
